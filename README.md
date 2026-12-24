@@ -26,7 +26,7 @@ Más de 20 años desarrollando aplicaciones de gestión: web, bases de datos, es
 
 | Proyecto | Qué es | Tecnologías |
 |---|---|---|
-| [**ApiZas**](https://github.com/josemanuelriu-cmd/ApiZas) | API REST para un club de juegos de mesa: juegos, sesiones, partidas y estadísticas. [Documentación en línea](https://apizas-production.up.railway.app/docs/index.html). | Laravel 12, Passport, MySQL, PHPUnit, Railway |
+| [**ApiZas**](https://github.com/josemanuelriu-cmd/ApiZas) | API REST para un club de juegos de mesa: juegos, sesiones, partidas y estadísticas, con documentación generada con Scribe. | Laravel 12, Passport, MySQL, PHPUnit, Railway |
 | [**zas-club-frontend-react**](https://github.com/josemanuelriu-cmd/zas-club-frontend-react) | Frontend que consume ApiZas, con pantallas según el rol del usuario. | React 18, Vite |
 | [**zas-club-web**](https://github.com/josemanuelriu-cmd/zas-club-web) | Aplicación web del club con roles de usuario y varios idiomas. | Laravel 12, Blade, MySQL |
 
