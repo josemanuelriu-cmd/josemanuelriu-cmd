@@ -26,6 +26,8 @@ Más de 20 años desarrollando aplicaciones de gestión: web, bases de datos, es
 
 | Proyecto | Qué es | Tecnologías |
 |---|---|---|
+| [**gestion-comercial-moda**](https://github.com/josemanuelriu-cmd/gestion-comercial-moda) | Aplicación de gestión a medida para una agencia comercial de moda, en producción: pedidos, comisiones, liquidaciones y 19 informes. Código privado: descripción y capturas. | Laravel 12, MySQL, Tailwind, Alpine.js, Ubuntu Server |
+
 | [**ApiZas**](https://github.com/josemanuelriu-cmd/ApiZas) | API REST para un club de juegos de mesa: juegos, sesiones, partidas y estadísticas, con documentación generada con Scribe. | Laravel 12, Passport, MySQL, PHPUnit, Railway |
 | [**zas-club-frontend-react**](https://github.com/josemanuelriu-cmd/zas-club-frontend-react) | Frontend que consume ApiZas, con pantallas según el rol del usuario. | React 18, Vite |
 | [**zas-club-web**](https://github.com/josemanuelriu-cmd/zas-club-web) | Aplicación web del club con roles de usuario y varios idiomas. | Laravel 12, Blade, MySQL |
